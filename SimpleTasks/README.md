@@ -30,7 +30,7 @@ SimpleTasks is a minimalist Android application designed to help users manage th
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/your-username/SimpleTasks.git
+   git clone https://github.com/AdityaS-appco/FyoTaskapp.git
    ```
 2. **Open the project in Android Studio:**
    - In Android Studio, select `File > Open` and navigate to the cloned `SimpleTasks` directory.
